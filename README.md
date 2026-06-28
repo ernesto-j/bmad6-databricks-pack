@@ -30,6 +30,11 @@ eight end-to-end workflows to any project. It is the v6 rebuild of the v4
 Plus `dbx-standards` (shared best-practice / Unity Catalog / Delta / preferences,
 loaded by every persona as persistent facts).
 
+Workflows and agents are **phase-tagged** for the v6 lifecycle view (audit/BA →
+`1-analysis`, architect → `3-solutioning`, build personas & delivery/migration
+workflows → `4-implementation`; platform, governance and operational reviews →
+`anytime`). Tags are organizational only — they don't hard-gate ordering.
+
 ## What's in this repo
 
 ```
