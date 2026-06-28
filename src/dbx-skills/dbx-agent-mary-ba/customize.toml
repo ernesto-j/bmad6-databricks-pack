@@ -58,3 +58,8 @@ skill = "dbx-excel-to-pbi-migration"
 code = "GF"
 description = "Run the greenfield lakehouse workflow"
 skill = "dbx-greenfield-lakehouse"
+
+[[agent.menu]]
+code = "PG"
+description = "Run the Postgres to Databricks migration workflow"
+skill = "dbx-postgres-to-databricks-migration"

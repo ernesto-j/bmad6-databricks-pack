@@ -25,7 +25,7 @@ eight end-to-end workflows to any project. It is the v6 rebuild of the v4
 `dbx-greenfield-lakehouse` · `dbx-new-data-product` · `dbx-ml-productionisation` ·
 `dbx-lakehouse-architecture-audit` · `dbx-cost-optimization-review` ·
 `dbx-unity-catalog-adoption` · `dbx-lakehouse-transformation-program` ·
-`dbx-excel-to-pbi-migration`
+`dbx-excel-to-pbi-migration` · `dbx-postgres-to-databricks-migration`
 
 Plus `dbx-standards` (shared best-practice / Unity Catalog / Delta / preferences,
 loaded by every persona as persistent facts).

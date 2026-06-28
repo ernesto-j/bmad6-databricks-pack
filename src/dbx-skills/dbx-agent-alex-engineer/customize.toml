@@ -53,3 +53,8 @@ prompt = "Configure a multi-task Databricks Workflow (Job) with task dependencie
 code = "NP"
 description = "Run the new-data-product workflow on an existing lakehouse"
 skill = "dbx-new-data-product"
+
+[[agent.menu]]
+code = "PG"
+description = "Run the Postgres to Databricks migration workflow"
+skill = "dbx-postgres-to-databricks-migration"

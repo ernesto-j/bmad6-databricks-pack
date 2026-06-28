@@ -53,3 +53,8 @@ skill = "dbx-cost-optimization-review"
 code = "UC"
 description = "Run the Unity Catalog adoption workflow"
 skill = "dbx-unity-catalog-adoption"
+
+[[agent.menu]]
+code = "PG"
+description = "Run the Postgres to Databricks migration workflow"
+skill = "dbx-postgres-to-databricks-migration"
