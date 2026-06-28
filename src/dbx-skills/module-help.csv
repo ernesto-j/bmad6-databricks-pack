@@ -1,0 +1,18 @@
+module,skill,display-name,menu-code,description,action,args,phase,preceded-by,followed-by,required,output-location,outputs
+Databricks Lakehouse Data Team,dbx-agent-maya,Maya — Lakehouse Architect,MAY,"Unity Catalog & namespace design, medallion architecture, multi-workspace topology, SQL warehouse sizing.",,,anytime,,,false,artifacts,architecture designs
+Databricks Lakehouse Data Team,dbx-agent-alex,Alex — Data Engineer,ALX,"Delta, Delta Live Tables, Auto Loader, Databricks Workflows, pipeline performance tuning.",,,anytime,,,false,artifacts,pipeline designs
+Databricks Lakehouse Data Team,dbx-agent-sophia,Sophia — Analytics Engineer,SOP,"Gold semantic/dimensional models, Databricks SQL, materialized views, BI connectivity.",,,anytime,,,false,artifacts,semantic models
+Databricks Lakehouse Data Team,dbx-agent-elena,Dr. Elena — Data Scientist & ML Engineer,ELN,"MLflow, Feature Store, AutoML, Model Serving, UC model governance.",,,anytime,,,false,artifacts,ML designs
+Databricks Lakehouse Data Team,dbx-agent-marcus,Marcus — Platform Engineer,MRC,"Provisioning, cluster policies, Asset Bundles CI/CD, networking, cost/FinOps.",,,anytime,,,false,artifacts,platform designs
+Databricks Lakehouse Data Team,dbx-agent-diana,Diana — Governance Specialist,DNA,"Unity Catalog grants, classification/ABAC, row/column masking, lineage, audit reporting.",,,anytime,,,false,artifacts,governance designs
+Databricks Lakehouse Data Team,dbx-agent-riley,Riley — BI & Visualisation Specialist,RLY,"DBSQL/AI-BI dashboards, Genie spaces, Power BI report design, accessibility.",,,anytime,,,false,artifacts,report designs
+Databricks Lakehouse Data Team,dbx-agent-mary,Mary — Technical Business Analyst,MRY,"Requirements elicitation, source-to-target mapping, data contracts, user stories.",,,anytime,,,false,artifacts,requirements
+Databricks Lakehouse Data Team,dbx-greenfield-lakehouse,Greenfield Lakehouse,GFL,Stand up a new Databricks platform from zero to a first data product.,,,anytime,,,false,artifacts,platform + first product
+Databricks Lakehouse Data Team,dbx-new-data-product,New Data Product,NDP,Add a domain pipeline + semantic model + dashboard to an existing governed lakehouse.,,,anytime,,,false,artifacts,new data product
+Databricks Lakehouse Data Team,dbx-ml-productionisation,ML Productionisation,MLP,"Take a model to served, monitored and governed.",,,anytime,,,false,artifacts,served model
+Databricks Lakehouse Data Team,dbx-lakehouse-architecture-audit,Lakehouse Architecture Audit,LAA,Evidence-based scored assessment of an existing platform with prioritised findings and roadmap.,,,anytime,,,false,artifacts,audit report
+Databricks Lakehouse Data Team,dbx-cost-optimization-review,Cost Optimization Review,COR,FinOps review of DBU spend and compute efficiency.,,,anytime,,,false,artifacts,cost review
+Databricks Lakehouse Data Team,dbx-unity-catalog-adoption,Unity Catalog Adoption,UCA,Move a legacy hive_metastore onto Unity Catalog governance.,,,anytime,,,false,artifacts,UC adoption plan
+Databricks Lakehouse Data Team,dbx-lakehouse-transformation-program,Lakehouse Transformation Program,LTP,Enterprise multi-domain Databricks adoption program.,,,anytime,,,false,artifacts,transformation program
+Databricks Lakehouse Data Team,dbx-excel-to-pbi-migration,Excel to Power BI Migration,XPB,"Rebuild a spreadsheet reporting model (e.g. P&L) as a governed Power BI solution with reconciliation.",,,anytime,,,false,artifacts,Power BI solution
+Databricks Lakehouse Data Team,dbx-standards,Databricks Shared Standards,STD,"Shared best-practice, Unity Catalog, Delta optimization and technical-preference standards.",,,anytime,,,false,artifacts,standards reference

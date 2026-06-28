@@ -1,0 +1,8 @@
+# Editable customization surface for the dbx-lakehouse-architecture-audit workflow.
+[workflow]
+activation_steps_prepend = []
+activation_steps_append = []
+persistent_facts = [
+  "file:{project-root}/**/dbx-standards/references/*.md",
+]
+on_complete = ""

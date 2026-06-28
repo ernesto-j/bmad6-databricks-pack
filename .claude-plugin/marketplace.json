@@ -1,0 +1,14 @@
+{
+  "name": "bmad6-databricks-pack",
+  "owner": "ernesto-j",
+  "description": "BMAD v6 Databricks Lakehouse Data Team module marketplace.",
+  "plugins": [
+    {
+      "name": "dbx",
+      "description": "Databricks Lakehouse Data Team — 8 specialist personas (architecture, engineering, analytics, ML, platform, governance, BI, BA) and 8 end-to-end workflows. Greenfield and operational, not migration.",
+      "version": "1.0.0",
+      "author": "ernesto-j",
+      "source": "src/dbx-skills"
+    }
+  ]
+}
