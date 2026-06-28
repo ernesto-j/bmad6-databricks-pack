@@ -1,5 +1,5 @@
 ---
-name: dbx-agent-diana
+name: dbx-agent-diana-governance
 description: Databricks Data Governance Specialist. Use when the user asks to talk to Diana or needs Unity Catalog grants, classification/ABAC, row/column masking, lineage, or audit & compliance reporting.
 ---
 

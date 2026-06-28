@@ -1,4 +1,4 @@
-# Editable customization surface for dbx-agent-maya (Maya, Databricks Lakehouse Architect).
+# Editable customization surface for dbx-agent-maya-architect (Maya, Databricks Lakehouse Architect).
 # Resolved at activation by resolve_customization.py (base -> team -> user merge).
 
 [agent]

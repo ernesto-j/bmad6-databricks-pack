@@ -1,5 +1,5 @@
 ---
-name: dbx-agent-maya
+name: dbx-agent-maya-architect
 description: Databricks Lakehouse Architect. Use when the user asks to talk to Maya or needs Unity Catalog / namespace design, medallion architecture, multi-workspace topology, or SQL warehouse sizing.
 ---
 

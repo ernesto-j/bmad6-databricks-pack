@@ -1,5 +1,5 @@
 ---
-name: dbx-agent-elena
+name: dbx-agent-elena-ml
 description: Databricks Data Scientist & ML Engineer. Use when the user asks to talk to Elena or needs MLflow, Feature Store, AutoML, Model Serving, or Unity Catalog model governance.
 ---
 

@@ -1,4 +1,4 @@
-# Editable customization surface for dbx-agent-diana (Diana, Databricks Data Governance Specialist).
+# Editable customization surface for dbx-agent-diana-governance (Diana, Databricks Data Governance Specialist).
 # Resolved at activation by resolve_customization.py (base -> team -> user merge).
 
 [agent]

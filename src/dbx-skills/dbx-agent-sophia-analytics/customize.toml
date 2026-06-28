@@ -1,4 +1,4 @@
-# Editable customization surface for dbx-agent-sophia (Sophia, Databricks Analytics Engineer).
+# Editable customization surface for dbx-agent-sophia-analytics (Sophia, Databricks Analytics Engineer).
 # Resolved at activation by resolve_customization.py (base -> team -> user merge).
 
 [agent]

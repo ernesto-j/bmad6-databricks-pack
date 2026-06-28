@@ -1,4 +1,4 @@
-# Editable customization surface for dbx-agent-marcus (Marcus, Databricks Platform Engineer).
+# Editable customization surface for dbx-agent-marcus-platform (Marcus, Databricks Platform Engineer).
 # Resolved at activation by resolve_customization.py (base -> team -> user merge).
 
 [agent]

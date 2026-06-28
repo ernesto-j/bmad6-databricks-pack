@@ -9,7 +9,7 @@ description: Stand up a new Databricks platform from zero to a first data produc
 
 Orchestrates the **Greenfield Lakehouse** workflow for the Databricks Lakehouse data team. The phase
 plan and agent hand-offs are defined below. Activate the lead persona for each phase
-from the dbx agent skills (e.g. `dbx-agent-maya`), produce the deliverables, then hand off.
+from the dbx agent skills (e.g. `dbx-agent-maya-architect`), produce the deliverables, then hand off.
 Honor the always-on standards (the dbx-standards references) at all times, and pause for
 the user between phases.
 

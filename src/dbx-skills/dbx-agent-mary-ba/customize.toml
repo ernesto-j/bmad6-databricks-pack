@@ -1,4 +1,4 @@
-# Editable customization surface for dbx-agent-mary (Mary, Technical Business Analyst (Data)).
+# Editable customization surface for dbx-agent-mary-ba (Mary, Technical Business Analyst (Data)).
 # Resolved at activation by resolve_customization.py (base -> team -> user merge).
 
 [agent]

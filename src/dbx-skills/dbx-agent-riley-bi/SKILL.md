@@ -1,5 +1,5 @@
 ---
-name: dbx-agent-riley
+name: dbx-agent-riley-bi
 description: Databricks BI & Visualisation Specialist. Use when the user asks to talk to Riley or needs Databricks SQL / AI-BI dashboards, Genie spaces, Power BI report design, data storytelling, or accessibility.
 ---
 

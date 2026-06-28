@@ -1,4 +1,4 @@
-# Editable customization surface for dbx-agent-alex (Alex, Databricks Data Engineer).
+# Editable customization surface for dbx-agent-alex-engineer (Alex, Databricks Data Engineer).
 # Resolved at activation by resolve_customization.py (base -> team -> user merge).
 
 [agent]

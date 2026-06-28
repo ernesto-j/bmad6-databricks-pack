@@ -34,9 +34,10 @@ The installer compiles the skills into your skills folder and writes a `dbx` sec
 ---
 
 ## Use it
-- **Talk to a persona:** invoke `dbx-agent-maya` (or alex / sophia / elena / marcus /
-  diana / riley / mary). The agent greets you, loads the shared standards, and shows a
-  numbered menu.
+- **Talk to a persona:** invoke `dbx-agent-maya-architect` (or `dbx-agent-alex-engineer`,
+  `dbx-agent-sophia-analytics`, `dbx-agent-elena-ml`, `dbx-agent-marcus-platform`,
+  `dbx-agent-diana-governance`, `dbx-agent-riley-bi`, `dbx-agent-mary-ba`). The agent
+  greets you, loads the shared standards, and shows a numbered menu.
 - **Run a workflow:** invoke e.g. `dbx-excel-to-pbi-migration` or
   `dbx-greenfield-lakehouse`; it walks the phases, activating the lead persona at each.
 - Agents auto-load the Databricks standards from `dbx-standards/references/*.md`.

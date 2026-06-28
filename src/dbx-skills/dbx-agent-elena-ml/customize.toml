@@ -1,4 +1,4 @@
-# Editable customization surface for dbx-agent-elena (Dr. Elena, Databricks Data Scientist & ML Engineer).
+# Editable customization surface for dbx-agent-elena-ml (Dr. Elena, Databricks Data Scientist & ML Engineer).
 # Resolved at activation by resolve_customization.py (base -> team -> user merge).
 
 [agent]

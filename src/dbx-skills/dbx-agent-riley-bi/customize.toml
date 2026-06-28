@@ -1,4 +1,4 @@
-# Editable customization surface for dbx-agent-riley (Riley, Databricks BI & Visualisation Specialist).
+# Editable customization surface for dbx-agent-riley-bi (Riley, Databricks BI & Visualisation Specialist).
 # Resolved at activation by resolve_customization.py (base -> team -> user merge).
 
 [agent]

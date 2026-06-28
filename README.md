@@ -11,14 +11,14 @@ eight end-to-end workflows to any project. It is the v6 rebuild of the v4
 
 | Skill | Persona | Role |
 |---|---|---|
-| `dbx-agent-maya` | Maya 🏗️ | Lakehouse Architect — Unity Catalog, medallion, multi-workspace, warehouse sizing |
-| `dbx-agent-alex` | Alex 🔧 | Data Engineer — Delta, DLT, Auto Loader, Workflows, tuning |
-| `dbx-agent-sophia` | Sophia 📐 | Analytics Engineer — Gold semantic models, DBSQL, BI connectivity |
-| `dbx-agent-elena` | Dr. Elena 🔬 | Data Scientist & ML Engineer — MLflow, Feature Store, Serving |
-| `dbx-agent-marcus` | Marcus 🛠️ | Platform Engineer — provisioning, cluster policies, Asset Bundles CI/CD, cost |
-| `dbx-agent-diana` | Diana 🛡️ | Governance — UC grants, ABAC, masking, lineage, audit |
-| `dbx-agent-riley` | Riley 📊 | BI & Visualisation — DBSQL/AI-BI dashboards, Genie, Power BI |
-| `dbx-agent-mary` | Mary 📝 | Technical BA — requirements, S2T mapping, data contracts, stories |
+| `dbx-agent-maya-architect` | Maya 🏗️ | Lakehouse Architect — Unity Catalog, medallion, multi-workspace, warehouse sizing |
+| `dbx-agent-alex-engineer` | Alex 🔧 | Data Engineer — Delta, DLT, Auto Loader, Workflows, tuning |
+| `dbx-agent-sophia-analytics` | Sophia 📐 | Analytics Engineer — Gold semantic models, DBSQL, BI connectivity |
+| `dbx-agent-elena-ml` | Dr. Elena 🔬 | Data Scientist & ML Engineer — MLflow, Feature Store, Serving |
+| `dbx-agent-marcus-platform` | Marcus 🛠️ | Platform Engineer — provisioning, cluster policies, Asset Bundles CI/CD, cost |
+| `dbx-agent-diana-governance` | Diana 🛡️ | Governance — UC grants, ABAC, masking, lineage, audit |
+| `dbx-agent-riley-bi` | Riley 📊 | BI & Visualisation — DBSQL/AI-BI dashboards, Genie, Power BI |
+| `dbx-agent-mary-ba` | Mary 📝 | Technical BA — requirements, S2T mapping, data contracts, stories |
 
 ## Workflows
 
@@ -51,7 +51,7 @@ installs their own v6 (`npx bmad-method install`).
 
 See **[INSTALL.md](INSTALL.md)**. In short: install BMAD v6, add this module (via the
 interactive installer's custom-source, or by copying the skills), then talk to a persona
-(`dbx-agent-maya`) or run a workflow (`dbx-excel-to-pbi-migration`).
+(`dbx-agent-maya-architect`) or run a workflow (`dbx-excel-to-pbi-migration`).
 
 ## Provenance & validation
 
