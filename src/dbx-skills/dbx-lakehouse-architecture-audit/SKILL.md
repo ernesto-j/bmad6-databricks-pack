@@ -1,6 +1,6 @@
 ---
 name: dbx-lakehouse-architecture-audit
-description: Evidence-based, scored assessment of an existing Databricks platform with prioritised findings and a roadmap.
+description: Evidence-based, scored assessment of an existing Databricks platform with prioritised findings and a roadmap. Its discovery phase also produces a reusable current-state documentation pack (brownfield onboarding) that other dbx workflows consume.
 ---
 
 # Lakehouse Architecture Audit (Databricks workflow)
@@ -29,9 +29,9 @@ metadata:
   workflow_name: "Lakehouse Architecture Audit"
   workflow_id: "lakehouse-architecture-audit"
   version: "1.0"
-  description: "Structured, evidence-based audit of an existing Databricks platform across security, cost, performance, data quality, governance, and reliability/DevOps — producing scored findings, prioritised recommendations, and an executive business case. Adapted from the Fabric 155-point architecture-audit."
-  scope: "Brownfield assessment; works with repo access OR documentation-only"
-  approach: "Elicitation-driven phases (Discovery → Assessment → Analysis → Recommendations → Reporting). REQUIRES user interaction; never invent findings."
+  description: "Structured, evidence-based audit of an existing Databricks platform across security, cost, performance, data quality, governance, and reliability/DevOps — producing scored findings, prioritised recommendations, and an executive business case. Phase 1 also produces a reusable current-state documentation pack (brownfield onboarding). Adapted from the Fabric 155-point architecture-audit."
+  scope: "Brownfield assessment AND brownfield documentation; works with repo access OR documentation-only"
+  approach: "Elicitation-driven phases (Discovery → Assessment → Analysis → Recommendations → Reporting). REQUIRES user interaction; never invent findings. Documenting (phase 1) is kept distinct from judging (phases 2+): phase 1 captures the estate as-is; later phases score and recommend."
 
 agents_involved:
   - data-architect       # Maya (lead)
@@ -51,12 +51,19 @@ assessment_dimensions:
 
 phases:
   phase_1_discovery:
-    name: "Discovery & Intake"
-    lead: technical-ba          # /mary
+    name: "Discovery, Intake & Current-State Documentation"
+    lead: technical-ba          # /mary (with Maya)
+    standalone: "Can be run on its own as brownfield onboarding — produces the Current-State Documentation Pack without the scored assessment. Other dbx workflows (new-data-product, migrations, cost review) consume this pack as input."
     deliverables:
       - "Audit scope, objectives, and stakeholders agreed"
       - "Access model (repo + workspace, or documentation-only)"
-      - "Current-state inventory: workspaces, catalogs, pipelines, jobs, warehouses, system.billing access"
+      - "Current-state inventory: workspaces, catalogs/schemas, pipelines (DLT/Jobs), warehouses, clusters, system.billing access"
+      - "Current-State Documentation Pack (reusable artifact):"
+      - "  - Platform topology & 'how it works' narrative (workspaces, metastore, medallion layout)"
+      - "  - Data dictionary / catalog of key tables (owner, grain, source, consumers)"
+      - "  - Lineage map (source → bronze → silver → gold → consumption) from UC lineage"
+      - "  - Integration & dependency map (sources, downstream apps/reports, schedules)"
+      - "  - Known issues / tech-debt register (captured, not yet scored)"
 
   phase_2_assessment:
     name: "Assessment (scored checklist)"
@@ -94,6 +101,7 @@ phases:
       - "Executive summary / business case with ROI and roadmap"
 
 success_criteria:
+  - "Current-State Documentation Pack captures the estate as-is (topology, data dictionary, lineage, dependencies) — reusable by other workflows"
   - "Every finding backed by evidence (config, query, system-table data) — none invented"
   - "Findings scored, prioritised, and quantified (cost / risk / performance)"
   - "Actionable roadmap with owners that maps to the pack's remediation workflows"
@@ -103,5 +111,8 @@ success_criteria:
 
 - Walk the phases in order; at each phase state the goal, activate the lead persona's
   skill, produce the deliverables, then hand off to the next.
+- **Brownfield onboarding:** if the user only wants to document an existing platform (not a
+  scored audit), run **phase 1 alone** and deliver the Current-State Documentation Pack, then
+  stop. Keep documenting (phase 1) separate from judging (phases 2+) — do not score in phase 1.
 - Never invent findings or figures — base everything on evidence and confirm with the user.
 - Write artifacts to the configured output location. Pause for the user between phases.
