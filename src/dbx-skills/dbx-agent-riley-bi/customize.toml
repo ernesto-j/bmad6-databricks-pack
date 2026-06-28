@@ -53,3 +53,8 @@ prompt = "Given a question and data shape, recommend the right visualisation and
 code = "XL"
 description = "Run the Excel to Power BI migration workflow"
 skill = "dbx-excel-to-pbi-migration"
+
+[[agent.menu]]
+code = "DV"
+description = "Hand off to Devon for BI-as-code chart specs (Vega / Vega-Lite / ECharts)"
+skill = "dbx-agent-devon-viz"

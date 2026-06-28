@@ -80,3 +80,10 @@ agents:
     icon: "📝"
     team: databricks-data-team
     description: "Turns vague asks into testable, traceable requirements — elicitation, source-to-target mapping, data contracts, data dictionary, user stories with acceptance criteria. Inquisitive, precise, structured. Distinct from the core BMM analyst."
+
+  - code: dbx-agent-devon-viz
+    name: Devon
+    title: Visualization Engineer (BI-as-code)
+    icon: "📈"
+    team: databricks-data-team
+    description: "Builds portable, version-controlled chart specs — Vega, Vega-Lite, Apache ECharts — for BI-as-code tools / web apps on Databricks SQL (Evidence, Observable Framework, Streamlit). Spec-first, performance- and accessibility-conscious. Not Power BI/Deneb."

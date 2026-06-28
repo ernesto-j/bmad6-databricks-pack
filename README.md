@@ -19,6 +19,7 @@ eight end-to-end workflows to any project. It is the v6 rebuild of the v4
 | `dbx-agent-diana-governance` | Diana 🛡️ | Governance — UC grants, ABAC, masking, lineage, audit |
 | `dbx-agent-riley-bi` | Riley 📊 | BI & Visualisation — DBSQL/AI-BI dashboards, Genie, Power BI |
 | `dbx-agent-mary-ba` | Mary 📝 | Technical BA — requirements, S2T mapping, data contracts, stories |
+| `dbx-agent-devon-viz` | Devon 📈 | Visualization Engineer (BI-as-code) — Vega, Vega-Lite, Apache ECharts specs for code-first BI on Databricks SQL |
 
 ## Workflows
 
