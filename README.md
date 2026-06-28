@@ -1,6 +1,7 @@
 # BMAD v6 — Databricks Lakehouse Data Team (`dbx` module)
 
-A **BMAD v6 module** that brings an eight-persona Databricks Lakehouse data team and
+A **BMAD v6 module** that brings a ten-persona Databricks Lakehouse data team (eight
+Databricks specialists plus two platform-agnostic visualization engineers) and
 eight end-to-end workflows to any project. It is the v6 rebuild of the v4
 `bmad4-databricks-pack` — re-authored as a proper v6 module (skills + `customize.toml` +
 `module.yaml`), validated with BMAD's own Builder tooling.
@@ -19,7 +20,8 @@ eight end-to-end workflows to any project. It is the v6 rebuild of the v4
 | `dbx-agent-diana-governance` | Diana 🛡️ | Governance — UC grants, ABAC, masking, lineage, audit |
 | `dbx-agent-riley-bi` | Riley 📊 | BI & Visualisation — DBSQL/AI-BI dashboards, Genie, Power BI |
 | `dbx-agent-mary-ba` | Mary 📝 | Technical BA — requirements, S2T mapping, data contracts, stories |
-| `dbx-agent-devon-viz` | Devon 📈 | Visualization Engineer (BI-as-code) — Vega, Vega-Lite, Apache ECharts specs for code-first BI on Databricks SQL |
+| `agent-vera-viz` | Vera 📈 | Visualization Engineer (BI-as-code) — Vega, Vega-Lite, Apache ECharts specs for code-first BI over any SQL warehouse |
+| `agent-devon-deneb` | Devon 🟡 | Power BI Deneb Specialist — custom Power BI visuals via Deneb (Vega/Vega-Lite), e.g. bracketed P&L waterfall |
 
 ## Workflows
 

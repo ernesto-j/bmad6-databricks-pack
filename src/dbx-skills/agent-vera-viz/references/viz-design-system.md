@@ -1,8 +1,9 @@
 # Shared Visualization Design System (BI-as-code)
 
-Applies to every spec Devon produces — Vega, Vega-Lite, and Apache ECharts — so output is
-consistent regardless of engine. Render targets are code-first BI tools / web apps on
-Databricks SQL (Evidence.dev, Observable Framework, Streamlit, custom web).
+Applies to every spec Vera produces — Vega, Vega-Lite, and Apache ECharts — so output is
+consistent regardless of engine. Render targets are code-first BI tools / web apps over a
+SQL warehouse (Evidence.dev, Observable Framework, Streamlit, custom web) — warehouse-agnostic
+(Databricks SQL, Snowflake, DuckDB, Postgres, etc.).
 
 ## Engine selection
 - **Vega-Lite** — concise statistical charts; the default. One spec ports between notebooks (Altair) and web.
@@ -26,7 +27,7 @@ Databricks SQL (Evidence.dev, Observable Framework, Streamlit, custom web).
 - Keyboard focus + ARIA where the rendering tool allows (ECharts/web).
 
 ## Performance
-- **Pre-aggregate in Databricks SQL** — don't ship raw rows to the browser; aggregate to what's visually meaningful.
+- **Pre-aggregate in SQL** — don't ship raw rows to the browser; aggregate to what's visually meaningful.
 - Scatter: keep < ~10k points; high cardinality → ECharts **canvas** renderer (not SVG).
 - Vega/Vega-Lite: minimise transform chains; prefer SQL-side calculation.
 - ECharts: enable `large: true` for big series; throttle interaction handlers.
